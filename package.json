@@ -1,0 +1,36 @@
+{
+  "name": "pi-rtk",
+  "version": "0.1.0",
+  "description": "Pi extension for rtk (Rust Token Killer) — transparently rewrites bash commands to use rtk for 60-90% token savings",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "rtk",
+    "token-savings",
+    "extension"
+  ],
+  "author": "Shaozhe Liu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stliu/pi-rtk.git"
+  },
+  "homepage": "https://github.com/stliu/pi-rtk#readme",
+  "bugs": {
+    "url": "https://github.com/stliu/pi-rtk/issues"
+  },
+  "files": [
+    "*.ts",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
